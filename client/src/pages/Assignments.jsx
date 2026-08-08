@@ -68,6 +68,19 @@ function Assignments() {
         return <h2>{error}</h2>;
     }
 
+    function formatDueDate(date) {
+
+    return new Date(date).toLocaleString("en-IN", {
+        day: "numeric",
+        month: "long",
+        year: "numeric",
+        hour: "numeric",
+        minute: "2-digit",
+        hour12: true
+    });
+
+}
+
     return (
 
         <div className={styles.layout}>
@@ -106,9 +119,8 @@ function Assignments() {
                                     </p>
 
                                     <span>
-                                        Due: {assignment.due_date}
-                                    </span>
-
+    Due: {formatDueDate(assignment.due_date)}
+</span>
                                 </div>
 
                                 <div className={styles.status}>
