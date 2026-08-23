@@ -3,6 +3,7 @@ import { useState, useEffect } from "react";
 import api from "../api/axios";
 import styles from "../styles/Dashboard.module.css";
 import Sidebar from "../components/Sidebar";
+import Chatbot from "../components/Chatbot";
 
 function Dashboard() {
 
@@ -162,6 +163,8 @@ if (error) {
                 </table>
 
             </div>
+
+            <Chatbot />
 
         </main>
 

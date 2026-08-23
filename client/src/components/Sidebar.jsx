@@ -19,7 +19,7 @@ function Sidebar() {
         <aside className={styles.sidebar}>
 
             <h2 className={styles.logo}>
-                University ERP
+                    
             </h2>
 
             <nav className={styles.navLinks}>

@@ -100,7 +100,7 @@ function Profile() {
                             <span>Department</span>
                             <p>{profile.department}</p>
                         </div>
-
+        
                         <div className={styles.detailItem}>
                             <span>Semester</span>
                             <p>{profile.semester}</p>
