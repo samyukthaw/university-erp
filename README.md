@@ -2,6 +2,8 @@
 
 A full-stack University ERP system that centralizes academic and administrative information for students, faculty, and administrators. The system includes role-based access, secure authentication, and an intelligent chatbot for student queries.
 
+Deployed on Vercel: https://university-erp-klry.vercel.app/
+
 ## Features
 
 ### 🔐 Authentication
